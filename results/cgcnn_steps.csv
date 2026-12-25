@@ -1,0 +1,3 @@
+step,id_ch,id_dis,Materials Project,"CGCNN, unseen compound","CGCNN, unseen chemical system"
+TiS2 -> Li0.5TiS2,mp-2156,mp-1223278,2.104753,2.366423,2.26526
+Li0.5TiS2 -> LiTiS2,mp-1223278,mp-9615,1.667181,1.702727,1.57083

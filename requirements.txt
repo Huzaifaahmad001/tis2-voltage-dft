@@ -1,0 +1,5 @@
+ase==3.30.0
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+# Quantum ESPRESSO 7.6 comes from conda-forge: mamba create -n qe -c conda-forge qe=7.6
