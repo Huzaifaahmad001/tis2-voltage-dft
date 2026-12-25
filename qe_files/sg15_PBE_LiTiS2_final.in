@@ -1,0 +1,50 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/content/work/sg15_PBE_LiTiS2_final'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/content/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 80
+   ecutrho          = 320
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.1
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 sg15_Ti.upf
+S 32.06 sg15_S.upf
+Li 6.94 sg15_Li.upf
+
+K_POINTS automatic
+12 12 8  0 0 0
+
+CELL_PARAMETERS angstrom
+3.43997866400000 0.00000000000000 0.00000000000000
+-1.71998933200000 2.97910891100000 -0.00000000000000
+0.00000000000000 -0.00000000000000 6.22092567500000
+
+ATOMIC_POSITIONS angstrom
+Ti 0.0000000000 0.0000000000 0.0000000000  
+S -0.0000000000 1.9860726075 1.4740437977  
+S 1.7199893318 0.9930363037 4.7468818775  
+Li 0.0000000000 0.0000000000 3.1104628376  
+

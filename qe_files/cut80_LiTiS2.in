@@ -1,0 +1,50 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/content/work/cut80_LiTiS2'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/content/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 80
+   ecutrho          = 320
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.1
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 dojo_Ti.upf
+S 32.06 dojo_S.upf
+Li 6.94 dojo_Li.upf
+
+K_POINTS automatic
+12 12 8  0 0 0
+
+CELL_PARAMETERS angstrom
+3.46000000000000 0.00000000000000 0.00000000000000
+-1.73000000000000 2.99644789709416 0.00000000000000
+0.00000000000000 0.00000000000000 6.19000000000000
+
+ATOMIC_POSITIONS angstrom
+Ti 0.0000000000 0.0000000000 0.0000000000  
+S 0.0000000000 1.9976319314 1.4237000000  
+S 1.7300000000 0.9988159657 4.7663000000  
+Li 0.0000000000 0.0000000000 3.0950000000  
+

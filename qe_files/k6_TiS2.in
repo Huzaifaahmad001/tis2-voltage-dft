@@ -1,0 +1,48 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/content/work/k6_TiS2'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/content/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 70
+   ecutrho          = 280
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 2
+   nat              = 3
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.1
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 dojo_Ti.upf
+S 32.06 dojo_S.upf
+
+K_POINTS automatic
+6 6 4  0 0 0
+
+CELL_PARAMETERS angstrom
+3.40800000000000 0.00000000000000 0.00000000000000
+-1.70400000000000 2.95141457609737 0.00000000000000
+0.00000000000000 0.00000000000000 5.69900000000000
+
+ATOMIC_POSITIONS angstrom
+Ti 0.0000000000 0.0000000000 0.0000000000  
+S 0.0000000000 1.9676097174 1.4247500000  
+S 1.7040000000 0.9838048587 4.2742500000  
+

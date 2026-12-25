@@ -1,0 +1,50 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/content/work/dojo_D3_TiS2_final'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/content/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 80
+   ecutrho          = 320
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   vdw_corr         = 'dft-d3'
+   dftd3_version    = 4
+   ntyp             = 2
+   nat              = 3
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.1
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ti 47.867 dojo_Ti.upf
+S 32.06 dojo_S.upf
+
+K_POINTS automatic
+12 12 8  0 0 0
+
+CELL_PARAMETERS angstrom
+3.36279081500000 0.00000000000000 0.00000000000000
+-1.68139540700000 2.91226227300000 -0.00000000000000
+-0.00000000000000 0.00000000000000 5.56328764000000
+
+ATOMIC_POSITIONS angstrom
+Ti 0.0000000000 0.0000000000 0.0000000000  
+S -0.0000000000 1.9415081822 1.4301245939  
+S 1.6813954075 0.9707540911 4.1331630464  
+

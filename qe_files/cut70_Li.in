@@ -1,0 +1,45 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/content/work/cut70_Li'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/content/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 70
+   ecutrho          = 280
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 1
+   nat              = 1
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.1
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Li 6.94 dojo_Li.upf
+
+K_POINTS automatic
+14 14 14  0 0 0
+
+CELL_PARAMETERS angstrom
+-1.75500000000000 1.75500000000000 1.75500000000000
+1.75500000000000 -1.75500000000000 1.75500000000000
+1.75500000000000 1.75500000000000 -1.75500000000000
+
+ATOMIC_POSITIONS angstrom
+Li 0.0000000000 0.0000000000 0.0000000000  
+
